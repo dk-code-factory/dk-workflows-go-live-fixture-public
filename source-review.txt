@@ -1,0 +1,1 @@
+Dedicated versioned-document and connector fixture.
